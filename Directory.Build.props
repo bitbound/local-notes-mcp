@@ -5,8 +5,8 @@
 
     <Authors>Jared Goodwin</Authors>
     <Copyright>©️ $([System.DateTime]::Now.Year) Bitbound</Copyright>
-    <RepositoryUrl>https://github.com/bitbound/Bitbound.LocalNotesMcp.git</RepositoryUrl>
-    <PackageProjectUrl>https://github.com/bitbound/Bitbound.LocalNotesMcp</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/bitbound/local-notes-mcp.git</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/bitbound/local-notes-mcp</PackageProjectUrl>
     <Company>Bitbound</Company>
     <Description>A Model Context Protocol (MCP) server for creating, reading, editing, and searching markdown notes stored in a folder.</Description>
     <PackageTags>mcp model-context-protocol notes markdown ai</PackageTags>

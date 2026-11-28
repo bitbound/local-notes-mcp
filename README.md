@@ -2,7 +2,7 @@
 
 An MCP server for creating, reading, editing, and searching markdown notes in a plain folder. Notes stay as ordinary `.md` files on disk — no git repository, no remote, no background sync.
 
-A folder-only sibling of [Bitbound.GitNotesMcp](https://github.com/bitbound/Bitbound.GitNotesMcp), for vaults that do not need versioning or cross-machine sync.
+A folder-only sibling of Bitbound.GitNotesMcp, for vaults that do not need versioning or cross-machine sync.
 
 ## Configuration
 
