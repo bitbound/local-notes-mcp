@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/Bitbound.LocalNotesMcp.Tests/Bitbound.LocalNotesMcp.Tests.csproj" />
+  </Folder>
+  <Project Path="Bitbound.LocalNotesMcp/Bitbound.LocalNotesMcp.csproj" />
+</Solution>
